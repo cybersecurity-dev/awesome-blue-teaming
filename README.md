@@ -1,5 +1,194 @@
 <div align="center">
 
+```mermaid
+ishikawa-beta
+  Blue Team Defensive Operations
+    Months 1-2: Foundations and Architecture
+      Governance
+        Blue team charter
+        Roles and responsibilities
+        Escalation paths
+        Legal and privacy requirements
+      Asset awareness
+        Critical systems
+        Data classification
+        Business services
+        Identity infrastructure
+      Network foundations
+        TCP-IP
+        DNS
+        HTTP and TLS
+        Firewalls and network flows
+      Host foundations
+        Windows security
+        Linux security
+        Active Directory
+        Cloud identity
+      Deliverables
+        Asset inventory
+        Network diagram
+        Defensive architecture baseline
+
+    Months 3-4: Telemetry and SIEM
+      Endpoint telemetry
+        Windows Event Logs
+        Sysmon
+        Linux auditd
+        EDR telemetry
+      Network telemetry
+        DNS
+        Proxy
+        Firewall
+        Zeek
+        Suricata
+      Cloud telemetry
+        Identity-provider logs
+        Control-plane logs
+        Workload logs
+        Storage access logs
+      SIEM engineering
+        Collection
+        Parsing
+        Normalization
+        Enrichment
+        Retention
+      Query languages
+        KQL
+        SPL
+        ES-QL
+        Lucene
+      Deliverables
+        Telemetry catalogue
+        Log-health dashboard
+        Investigation dashboard
+
+    Months 5-6: Detection and Investigation
+      Detection engineering
+        Detection hypothesis
+        Threat behavior
+        Required telemetry
+        Expected evidence
+      Detection content
+        Sigma
+        Native SIEM queries
+        Correlation rules
+        Behavioral analytics
+      Detection quality
+        False positives
+        False negatives
+        Threshold tuning
+        Environmental baselines
+      Alert triage
+        Validation
+        Enrichment
+        Prioritization
+        Escalation
+      Investigation
+        Timeline reconstruction
+        Process trees
+        Entity correlation
+        Evidence preservation
+      Deliverables
+        Detection repository
+        Triage checklist
+        Investigation report
+
+    Months 7-8: Endpoint, Identity, Network and Cloud
+      Endpoint defense
+        Process execution
+        File activity
+        Registry changes
+        Persistence indicators
+        EDR containment
+      Identity defense
+        Authentication anomalies
+        Privileged access
+        Group membership changes
+        Token and session activity
+      Network defense
+        Beaconing
+        Lateral movement
+        DNS anomalies
+        Suspicious data transfer
+      Cloud defense
+        Control-plane changes
+        Workload identity
+        Storage access
+        Security-group changes
+      Threat hunting
+        Hypothesis
+        Data collection
+        Analysis
+        Findings
+        Detection creation
+      Deliverables
+        Endpoint playbook
+        Identity playbook
+        Network and cloud hunt report
+
+    Months 9-10: Incident Response and Threat Hunting
+      Incident management
+        Classification
+        Prioritization
+        Coordination
+        Communication
+      Response
+        Containment
+        Eradication
+        Recovery
+        Validation
+      Forensics
+        Disk evidence
+        Memory evidence
+        Network evidence
+        Cloud evidence
+      Threat intelligence
+        Indicators
+        Adversary behavior
+        ATT&CK mapping
+        Intelligence requirements
+      Hunting operations
+        Hunt hypothesis
+        Query development
+        Evidence review
+        Detection opportunities
+      Deliverables
+        Incident playbook
+        Forensic report
+        Intelligence-led hunt package
+
+    Months 11-12: Automation and Improvement
+      Automation
+        Python
+        PowerShell
+        SOAR workflows
+        API integrations
+      Metrics
+        Mean time to detect
+        Mean time to acknowledge
+        Mean time to contain
+        False-positive rate
+      Coverage
+        Techniques monitored
+        Detection validation
+        Telemetry availability
+        Regression testing
+      Continuous improvement
+        Lessons learned
+        Detection tuning
+        Playbook revision
+        Control remediation
+      Capstone
+        Incident simulation
+        SOC investigation
+        Containment decision
+        Executive report
+      Deliverables
+        Automated enrichment workflow
+        Blue team scorecard
+        Capstone incident report
+```
+
 # **`Awesome`** [Blue](https://wikipedia.org/wiki/Blue_team_(computer_security)) [Teaming](https://www.ibm.com/think/topics/blue-team) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 </div>
 
