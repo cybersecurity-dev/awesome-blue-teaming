@@ -198,11 +198,55 @@ ishikawa-beta
 <p align="center">
     <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
     &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
     &nbsp;
     <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
+
+```mermaid
+flowchart LR
+    START((Start)) ==> S1(( )) ==> S2(( )) ==> S3(( )) ==> S4(( )) ==> S5(( )) ==> HEAD{{"Blue Teaming<br/>Detect, Investigate<br/>Respond and Improve"}}
+
+    UNDERSTAND["Months 1-2<br/><b>Understand the Environment</b><br/><br/>• Governance and assets<br/>• Networks and protocols<br/>• Windows and Linux<br/>• Identity architecture"] --> S1
+
+    INSTRUMENT["Months 3-4<br/><b>Instrument and Monitor</b><br/><br/>• Endpoint telemetry<br/>• Network telemetry<br/>• Cloud audit logs<br/>• SIEM engineering"] --> S2
+
+    DETECT["Months 5-6<br/><b>Detect and Investigate</b><br/><br/>• Detection hypotheses<br/>• Sigma and SIEM rules<br/>• Alert triage<br/>• Evidence correlation"] --> S3
+
+    DEFEND["Months 7-8<br/><b>Defend Core Environments</b><br/><br/>• Endpoint defense<br/>• Identity monitoring<br/>• Network hunting<br/>• Cloud security"] --> S4
+
+    RESPOND["Months 9-10<br/><b>Respond and Hunt</b><br/><br/>• Incident response<br/>• Digital forensics<br/>• Threat intelligence<br/>• Threat hunting"] --> S5
+
+    IMPROVE["Months 11-12<br/><b>Automate and Improve</b><br/><br/>• SOAR workflows<br/>• SOC metrics<br/>• Regression testing<br/>• Capstone exercise"] --> HEAD
+
+    UNDERSTAND ~~~ INSTRUMENT
+    INSTRUMENT ~~~ DETECT
+    DETECT ~~~ DEFEND
+    DEFEND ~~~ RESPOND
+    RESPOND ~~~ IMPROVE
+
+    classDef head fill:#0F3D5E,color:#FFFFFF,stroke:#38BDF8,stroke-width:4px
+    classDef spine fill:#0369A1,color:#FFFFFF,stroke:#38BDF8,stroke-width:2px
+    classDef understand fill:#E0F2FE,color:#0C4A6E,stroke:#0EA5E9,stroke-width:2px
+    classDef instrument fill:#DCFCE7,color:#14532D,stroke:#22C55E,stroke-width:2px
+    classDef detect fill:#F3E8FF,color:#581C87,stroke:#A855F7,stroke-width:2px
+    classDef defend fill:#FFEDD5,color:#7C2D12,stroke:#F97316,stroke-width:2px
+    classDef respond fill:#FCE7F3,color:#831843,stroke:#EC4899,stroke-width:2px
+    classDef improve fill:#FEF9C3,color:#713F12,stroke:#EAB308,stroke-width:2px
+
+    class HEAD head
+    class START,S1,S2,S3,S4,S5 spine
+    class UNDERSTAND understand
+    class INSTRUMENT instrument
+    class DETECT detect
+    class DEFEND defend
+    class RESPOND respond
+    class IMPROVE improve
+
+    linkStyle 0,1,2,3,4,5 stroke:#0369A1,stroke-width:7px
+    linkStyle 6,7,8,9,10,11 stroke:#0369A1,stroke-width:3px
+```
 
 ## 📖 Contents
 - [Blue Teams vs Purple Teams vs. Red Teams](#blue-teams-vs-purple-teams-vs-red-teams)
